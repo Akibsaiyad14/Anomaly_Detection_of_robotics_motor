@@ -1,0 +1,14 @@
+# Ignore Python environment directories
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore .csv and .txt files
+*.csv
+# *.txt
+.env
+processing_log.txt
+required.txt
+# //req.txt

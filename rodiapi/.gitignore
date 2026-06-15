@@ -1,0 +1,4 @@
+# Inside python-api/.gitignore
+*.pyc
+__pycache__/
+.env
